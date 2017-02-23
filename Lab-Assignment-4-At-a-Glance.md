@@ -2,7 +2,7 @@
 
 This Wiki encloses the development information and the Screenshots of Lab Assignment 4 of Advanced Software Engineering course.
 
-Lab Assignment 3 is to create an android application where an user can register and login into the application. User once logs in can be able to obtain the geolocation and the directions between the Source & Destination. It has been implemented using the Google Maps Android API. 
+Lab Assignment 4 is to create an android application where an user can register and login into the application. User once logs in can be able to obtain the geolocation and the directions between the Source & Destination. It has been implemented using the Google Maps Android API. 
 
 My application has different pages and their functionality is explained below in detail.
 
